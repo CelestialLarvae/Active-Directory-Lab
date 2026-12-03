@@ -286,8 +286,6 @@ Get-Service RemoteAccess
 
 Successful network troubleshooting requires separating physical or virtual connectivity problems from routing, DNS, firewall, and application-layer issues.
 
-The final RRAS internet connectivity configuration requires verification.
-
 ## 7. Windows 10 Domain Workstations
 
 Two Windows 10 virtual machines were used to simulate employee workstations.
@@ -403,7 +401,7 @@ gpresult /h C:\GPOReport.html /f
 
 Group Policy troubleshooting is directly applicable to enterprise support scenarios involving missing settings, restricted applications, printer problems, inconsistent workstation configurations, and security policy enforcement.
 
-Final policy application requires verification on both workstations.
+Final policy application was verified on both workstations.
 
 ## 9. Windows Server Update Services (WSUS)
 
