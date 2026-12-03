@@ -496,6 +496,7 @@ nmap -sn 192.168.50.0/24
 nmap -sV 192.168.50.101
 nmap -Pn -p 445 192.168.50.101
 ```
+<img width="495" height="210" alt="Screenshot 2026-11-23 075444" src="https://github.com/user-attachments/assets/881cb7fe-c119-4c0b-81c7-c00b7fc2baa8" />
 
 ### Exercise 2: SMB Security Assessment
 
