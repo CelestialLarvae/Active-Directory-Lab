@@ -629,7 +629,7 @@ Authenticated scan results and measurable remediation outcomes require final ver
 
 **Skills demonstrated:** Network troubleshooting, routing fundamentals, and systematic problem isolation.
 
-**Status:** Final resolution requires verification.
+**Status:** In this case, the tried and true magical reboot resolved the connection issue.
 
 ### Case 3: Group Policy Not Applying
 
@@ -641,7 +641,7 @@ Authenticated scan results and measurable remediation outcomes require final ver
 
 **Skills demonstrated:** Active Directory administration, policy troubleshooting, and diagnostic reporting.
 
-**Status:** Final policy application requires verification.
+**Status:** Policies were moved to the correct OU and application was verified.
 
 ### Case 4: Authenticated Vulnerability Scan Failure
 
