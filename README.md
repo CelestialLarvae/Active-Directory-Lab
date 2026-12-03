@@ -168,6 +168,8 @@ Active Directory is commonly used by help desk technicians to manage accounts, t
 
 This environment also provides a foundation for practicing employee onboarding, offboarding, and access management.
 
+<img width="1280" height="760" alt="1795470436931" src="https://github.com/user-attachments/assets/587b14f7-39fb-45dd-a027-6a949fed7ee8" />
+
 ## 4. DNS Configuration
 
 DNS was configured to support Active Directory communication and domain service discovery.
@@ -526,6 +528,8 @@ The example account is fictional. No actual usernames, passwords, or authenticat
 - Authentication and authorization concepts.
 - Identifying unnecessary network exposure.
 - Understanding firewall behavior.
+
+<img width="777" height="681" alt="1795470437330" src="https://github.com/user-attachments/assets/143102b1-c030-417c-a64f-f78b6533d181" />
 
 ## 11. Authenticated Vulnerability Scanning with Greenbone/OpenVAS
 
